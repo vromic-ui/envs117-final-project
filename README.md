@@ -13,3 +13,5 @@ State Highway Network, California Department of Transportation, https://gis.data
 Farmland: California Department of Conservation, https://data.ca.gov/@california-department-of-conservation/california-important-farmland-2020
 
 Soil pH: United States Department of Agriculture, https://gdg.sc.egov.usda.gov/
+
+[View the interactive map](https://vromic-ui.github.io/envs117-final-project/Outputs/transport_distance_context_map.html)
